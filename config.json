@@ -11,8 +11,8 @@
   "max_alerts_per_run": 3,
   "quiet_hours": [3, 8],
   "leagues": [
-    { "key": "soccer_norway_1_division", "title": "Noruega 1. division", "risk": 4 },
-    { "key": "soccer_sweden_superettan", "title": "Suecia Superettan", "risk": 4 },
-    { "key": "soccer_greece_super_league_2", "title": "Grecia Super League 2", "risk": 5 }
+    { "key": "soccer_germany_liga3", "title": "Alemania 3. Liga", "risk": 4 },
+    { "key": "soccer_italy_serie_b", "title": "Italia Serie B", "risk": 4 },
+    { "key": "soccer_poland_ekstraklasa", "title": "Polonia Ekstraklasa", "risk": 4 }
   ]
 }
