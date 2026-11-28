@@ -1,0 +1,18 @@
+{
+  "region": "eu",
+  "markets": "totals,spreads",
+  "threshold": 78,
+  "min_pp": 4.0,
+  "min_age_min": 60,
+  "min_books": 3,
+  "max_reversals": 1,
+  "kickoff_window_h": [3, 96],
+  "bankroll": 1000,
+  "max_alerts_per_run": 3,
+  "quiet_hours": [3, 8],
+  "leagues": [
+    { "key": "soccer_norway_1_division", "title": "Noruega 1. division", "risk": 4 },
+    { "key": "soccer_sweden_superettan", "title": "Suecia Superettan", "risk": 4 },
+    { "key": "soccer_greece_super_league_2", "title": "Grecia Super League 2", "risk": 5 }
+  ]
+}
